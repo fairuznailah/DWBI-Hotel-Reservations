@@ -1,0 +1,1106 @@
+countryOrRegion,holidayName,normalizeHolidayName,isPaidTimeOff,countryRegionCode,date
+Argentina,Año Nuevo [New Year's Day],Año Nuevo [New Year's Day],,AR,2017-01-01
+Australia,New Year's Day,New Year's Day,,AU,2017-01-01
+Austria,Neujahr,Neujahr,,AT,2017-01-01
+Belarus,Новый год,Новый год,,BY,2017-01-01
+Belgium,Nieuwjaarsdag,Nieuwjaarsdag,,BE,2017-01-01
+Brazil,Ano novo,Ano novo,,BR,2017-01-01
+Canada,New Year's Day,New Year's Day,,CA,2017-01-01
+Croatia,Nova Godina,Nova Godina,,HR,2017-01-01
+Czech,Den obnovy samostatného českého státu,Den obnovy samostatného českého státu,,CZ,2017-01-01
+Denmark,Nytårsdag,Nytårsdag,,DK,2017-01-01
+England,New Year's Day,New Year's Day,,,2017-01-01
+Finland,Uudenvuodenpäivä,Uudenvuodenpäivä,,FI,2017-01-01
+France,Jour de l'an,Jour de l'an,,FR,2017-01-01
+Germany,Neujahr,Neujahr,,DE,2017-01-01
+Hungary,Újév,Újév,,HU,2017-01-01
+Ireland,New Year's Day,New Year's Day,,IE,2017-01-01
+Isle of Man,New Year's Day,New Year's Day,,IM,2017-01-01
+Italy,Capodanno,Capodanno,,IT,2017-01-01
+Japan,元日,元日,,JP,2017-01-01
+Mexico,Año Nuevo [New Year's Day],Año Nuevo [New Year's Day],,MX,2017-01-01
+Netherlands,Nieuwjaarsdag,Nieuwjaarsdag,,NL,2017-01-01
+New Zealand,New Year's Day,New Year's Day,,NZ,2017-01-01
+Northern Ireland,New Year's Day,New Year's Day,,,2017-01-01
+Norway,"Første nyttårsdag, Søndag","Første nyttårsdag, Søndag",,NO,2017-01-01
+Poland,Nowy Rok,Nowy Rok,,PL,2017-01-01
+Portugal,Ano Novo,Ano Novo,,PT,2017-01-01
+Scotland,New Year's Day,New Year's Day,,,2017-01-01
+Slovenia,novo leto,novo leto,,SI,2017-01-01
+South Africa,New Year's Day,New Year's Day,,ZA,2017-01-01
+Spain,Año nuevo,Año nuevo,,ES,2017-01-01
+Sweden,"Nyårsdagen, Söndag","Nyårsdagen, Söndag",,SE,2017-01-01
+Switzerland,Neujahrestag,Neujahrestag,,CH,2017-01-01
+Ukraine,Новий рік,Новий рік,,UA,2017-01-01
+United Kingdom,New Year's Day,New Year's Day,True,GB,2017-01-01
+United States,New Year's Day,New Year's Day,True,US,2017-01-01
+Wales,New Year's Day,New Year's Day,,,2017-01-01
+Australia,New Year's Day (Observed),New Year's Day,,AU,2017-01-02
+Canada,New Year's Day (Observed),New Year's Day,,CA,2017-01-02
+England,New Year's Day (Observed),New Year's Day,,,2017-01-02
+Ireland,New Year's Day (Observed),New Year's Day,,IE,2017-01-02
+Isle of Man,New Year's Day (Observed),New Year's Day,,IM,2017-01-02
+Japan,振替休日,振替休日,,JP,2017-01-02
+Mexico,Año Nuevo [New Year's Day] (Observed),Año Nuevo [New Year's Day],,MX,2017-01-02
+New Zealand,Day after New Year's Day,Day after New Year's Day,,NZ,2017-01-02
+Northern Ireland,New Year's Day (Observed),New Year's Day,,,2017-01-02
+Scotland,"New Year Holiday, New Year's Day (Observed)","New Year Holiday, New Year's Day",,,2017-01-02
+Slovenia,novo leto,novo leto,,SI,2017-01-02
+South Africa,New Year's Day (Observed),New Year's Day,,ZA,2017-01-02
+United Kingdom,"New Year Holiday [Scotland], New Year's Day (Observed)","New Year Holiday , New Year's Day",True,GB,2017-01-02
+United States,New Year's Day (Observed),New Year's Day,True,US,2017-01-02
+Wales,New Year's Day (Observed),New Year's Day,,,2017-01-02
+New Zealand,New Year's Day (Observed),New Year's Day,,NZ,2017-01-03
+Scotland,New Year Holiday (Observed),New Year Holiday,,,2017-01-03
+United Kingdom,New Year Holiday [Scotland] (Observed),New Year Holiday,True,GB,2017-01-03
+Austria,Heilige Drei Könige,Heilige Drei Könige,,AT,2017-01-06
+Croatia,Sveta tri kralja,Sveta tri kralja,,HR,2017-01-06
+Finland,Loppiainen,Loppiainen,,FI,2017-01-06
+Italy,Epifania del Signore,Epifania del Signore,,IT,2017-01-06
+Poland,Święto Trzech Króli,Święto Trzech Króli,,PL,2017-01-06
+Spain,Epifanía del Señor,Epifanía del Señor,,ES,2017-01-06
+Sweden,Trettondedag jul,Trettondedag jul,,SE,2017-01-06
+Belarus,Рождество Христово (православное Рождество),Рождество Христово (православное Рождество),,BY,2017-01-07
+Ukraine,Різдво Христове (православне),Різдво Христове (православне),,UA,2017-01-07
+Norway,Søndag,Søndag,,NO,2017-01-08
+Sweden,Söndag,Söndag,,SE,2017-01-08
+Colombia,Día de los Reyes Magos [Epiphany](Observed),Día de los Reyes Magos [Epiphany],,CO,2017-01-09
+Japan,成人の日,成人の日,,JP,2017-01-09
+India,Makar Sankranti / Pongal,Makar Sankranti / Pongal,False,IN,2017-01-14
+Norway,Søndag,Søndag,,NO,2017-01-15
+Sweden,Söndag,Söndag,,SE,2017-01-15
+United States,Martin Luther King Jr. Day,Martin Luther King Jr. Day,,US,2017-01-16
+Norway,Søndag,Søndag,,NO,2017-01-22
+Sweden,Söndag,Söndag,,SE,2017-01-22
+Australia,Australia Day,Australia Day,,AU,2017-01-26
+India,Republic Day,Republic Day,True,IN,2017-01-26
+Norway,Søndag,Søndag,,NO,2017-01-29
+Sweden,Söndag,Söndag,,SE,2017-01-29
+Mexico,Día de la Constitución [Constitution Day],Día de la Constitución [Constitution Day],,MX,2017-02-05
+Norway,Søndag,Søndag,,NO,2017-02-05
+Sweden,Söndag,Söndag,,SE,2017-02-05
+Mexico,Día de la Constitución [Constitution Day] (Observed),Día de la Constitución [Constitution Day],,MX,2017-02-06
+New Zealand,Waitangi Day,Waitangi Day,,NZ,2017-02-06
+Slovenia,Prešernov dan,Prešernov dan,,SI,2017-02-08
+Japan,建国記念の日,建国記念の日,,JP,2017-02-11
+Norway,Søndag,Søndag,,NO,2017-02-12
+Sweden,Söndag,Söndag,,SE,2017-02-12
+Norway,Søndag,Søndag,,NO,2017-02-19
+Sweden,Söndag,Söndag,,SE,2017-02-19
+Canada,Family Day,Family Day,,CA,2017-02-20
+United States,Washington's Birthday,Washington's Birthday,True,US,2017-02-20
+Norway,Søndag,Søndag,,NO,2017-02-26
+Sweden,Söndag,Söndag,,SE,2017-02-26
+Argentina,Día de Carnaval [Carnival's Day],Día de Carnaval [Carnival's Day],,AR,2017-02-27
+Argentina,Día de Carnaval [Carnival's Day],Día de Carnaval [Carnival's Day],,AR,2017-02-28
+Brazil,Carnaval,Carnaval,,BR,2017-02-28
+Brazil,Quarta-feira de cinzas (Início da Quaresma),Quarta-feira de cinzas (Início da Quaresma),,BR,2017-03-01
+Norway,Søndag,Søndag,,NO,2017-03-05
+Sweden,Söndag,Söndag,,SE,2017-03-05
+Belarus,День женщин,День женщин,,BY,2017-03-08
+Ukraine,Міжнародний жіночий день,Міжнародний жіночий день,,UA,2017-03-08
+Norway,Søndag,Søndag,,NO,2017-03-12
+Sweden,Söndag,Söndag,,SE,2017-03-12
+Hungary,Nemzeti ünnep,Nemzeti ünnep,,HU,2017-03-15
+Ireland,St. Patrick's Day,St. Patrick's Day,,IE,2017-03-17
+Northern Ireland,St. Patrick's Day,St. Patrick's Day,,,2017-03-17
+United Kingdom,St. Patrick's Day [Northern Ireland],St. Patrick's Day,False,GB,2017-03-17
+Norway,Søndag,Søndag,,NO,2017-03-19
+Sweden,Söndag,Söndag,,SE,2017-03-19
+Colombia,Día de San José [Saint Joseph's Day](Observed),Día de San José [Saint Joseph's Day],,CO,2017-03-20
+Japan,春分の日,春分の日,,JP,2017-03-20
+Mexico,Natalicio de Benito Juárez [Benito Juárez's birthday] (Observed),Natalicio de Benito Juárez [Benito Juárez's birthday],,MX,2017-03-20
+Mexico,Natalicio de Benito Juárez [Benito Juárez's birthday],Natalicio de Benito Juárez [Benito Juárez's birthday],,MX,2017-03-21
+South Africa,Human Rights Day,Human Rights Day,,ZA,2017-03-21
+Argentina,Día Nacional de la Memoria por la Verdad y la Justicia [Memory's National Day for the Truth and Justice],Día Nacional de la Memoria por la Verdad y la Justicia [Memory's National Day for the Truth and Justice],,AR,2017-03-24
+Norway,Søndag,Søndag,,NO,2017-03-26
+Sweden,Söndag,Söndag,,SE,2017-03-26
+Argentina,Día del Veterano y de los Caidos en la Guerra de Malvinas [Veterans Day and the Fallen in the Malvinas War],Día del Veterano y de los Caidos en la Guerra de Malvinas [Veterans Day and the Fallen in the Malvinas War],,AR,2017-04-02
+Norway,Søndag,Søndag,,NO,2017-04-02
+Sweden,Söndag,Söndag,,SE,2017-04-02
+Denmark,Palmesøndag,Palmesøndag,,DK,2017-04-09
+Norway,Søndag,Søndag,,NO,2017-04-09
+Sweden,Söndag,Söndag,,SE,2017-04-09
+Argentina,Semana Santa (Jueves Santo)  [Holy day (Holy Thursday)],Semana Santa (Jueves Santo)  [Holy day (Holy Thursday)],,AR,2017-04-13
+Colombia,Jueves Santo [Maundy Thursday],Jueves Santo [Maundy Thursday],,CO,2017-04-13
+Denmark,Skærtorsdag,Skærtorsdag,,DK,2017-04-13
+Norway,Skjærtorsdag,Skjærtorsdag,,NO,2017-04-13
+Argentina,Semana Santa (Viernes Santo)  [Holy day (Holy Friday)],Semana Santa (Viernes Santo)  [Holy day (Holy Friday)],,AR,2017-04-14
+Australia,Good Friday,Good Friday,,AU,2017-04-14
+Brazil,Sexta-feira Santa,Sexta-feira Santa,,BR,2017-04-14
+Canada,Good Friday,Good Friday,,CA,2017-04-14
+Colombia,Viernes Santo [Good Friday],Viernes Santo [Good Friday],,CO,2017-04-14
+Czech,Velký pátek,Velký pátek,,CZ,2017-04-14
+Denmark,Langfredag,Langfredag,,DK,2017-04-14
+England,Good Friday,Good Friday,,,2017-04-14
+Finland,Pitkäperjantai,Pitkäperjantai,,FI,2017-04-14
+Germany,Karfreitag,Karfreitag,,DE,2017-04-14
+Hungary,Nagypéntek,Nagypéntek,,HU,2017-04-14
+Isle of Man,Good Friday,Good Friday,,IM,2017-04-14
+Netherlands,Goede Vrijdag,Goede Vrijdag,,NL,2017-04-14
+New Zealand,Good Friday,Good Friday,,NZ,2017-04-14
+Northern Ireland,Good Friday,Good Friday,,,2017-04-14
+Norway,Langfredag,Langfredag,,NO,2017-04-14
+Portugal,Sexta-feira Santa,Sexta-feira Santa,,PT,2017-04-14
+Scotland,Good Friday,Good Friday,,,2017-04-14
+South Africa,Good Friday,Good Friday,,ZA,2017-04-14
+Sweden,Långfredagen,Långfredagen,,SE,2017-04-14
+Switzerland,Karfreitag,Karfreitag,,CH,2017-04-14
+United Kingdom,Good Friday,Good Friday,True,GB,2017-04-14
+Wales,Good Friday,Good Friday,,,2017-04-14
+Argentina,Día de Pascuas [Easter Day],Día de Pascuas [Easter Day],,AR,2017-04-16
+Belgium,Pasen,Pasen,,BE,2017-04-16
+Brazil,Páscoa,Páscoa,,BR,2017-04-16
+Croatia,Uskrs,Uskrs,,HR,2017-04-16
+Denmark,Påskedag,Påskedag,,DK,2017-04-16
+Finland,Pääsiäispäivä,Pääsiäispäivä,,FI,2017-04-16
+Hungary,Húsvét,Húsvét,,HU,2017-04-16
+Italy,Pasqua di Resurrezione,Pasqua di Resurrezione,,IT,2017-04-16
+Netherlands,Eerste paasdag,Eerste paasdag,,NL,2017-04-16
+Norway,"Første påskedag, Søndag","Første påskedag, Søndag",,NO,2017-04-16
+Poland,Niedziela Wielkanocna,Niedziela Wielkanocna,,PL,2017-04-16
+Portugal,Páscoa,Páscoa,,PT,2017-04-16
+Sweden,"Påskdagen, Söndag","Påskdagen, Söndag",,SE,2017-04-16
+Switzerland,Ostern,Ostern,,CH,2017-04-16
+Ukraine,Пасха (Великдень),Пасха (Великдень),,UA,2017-04-16
+Australia,Easter Monday,Easter Monday,,AU,2017-04-17
+Austria,Ostermontag,Ostermontag,,AT,2017-04-17
+Belgium,Paasmaandag,Paasmaandag,,BE,2017-04-17
+Croatia,Uskrsni ponedjeljak,Uskrsni ponedjeljak,,HR,2017-04-17
+Czech,Velikonoční pondělí,Velikonoční pondělí,,CZ,2017-04-17
+Denmark,Anden påskedag,Anden påskedag,,DK,2017-04-17
+England,Easter Monday,Easter Monday,,,2017-04-17
+Finland,2. pääsiäispäivä,2. pääsiäispäivä,,FI,2017-04-17
+France,Lundi de Pâques,Lundi de Pâques,,FR,2017-04-17
+Germany,Ostermontag,Ostermontag,,DE,2017-04-17
+Hungary,Húsvét Hétfő,Húsvét Hétfő,,HU,2017-04-17
+Ireland,Easter Monday,Easter Monday,,IE,2017-04-17
+Isle of Man,Easter Monday,Easter Monday,,IM,2017-04-17
+Italy,Lunedì dell'Angelo,Lunedì dell'Angelo,,IT,2017-04-17
+Netherlands,Tweede paasdag,Tweede paasdag,,NL,2017-04-17
+New Zealand,Easter Monday,Easter Monday,,NZ,2017-04-17
+Northern Ireland,Easter Monday,Easter Monday,,,2017-04-17
+Norway,Andre påskedag,Andre påskedag,,NO,2017-04-17
+Poland,Poniedziałek Wielkanocny,Poniedziałek Wielkanocny,,PL,2017-04-17
+Slovenia,Velikonočni ponedeljek,Velikonočni ponedeljek,,SI,2017-04-17
+South Africa,Family Day,Family Day,,ZA,2017-04-17
+Sweden,Annandag påsk,Annandag påsk,,SE,2017-04-17
+Switzerland,Ostermontag,Ostermontag,,CH,2017-04-17
+United Kingdom,"Easter Monday [England, Wales, Northern Ireland]",Easter Monday,True,GB,2017-04-17
+Wales,Easter Monday,Easter Monday,,,2017-04-17
+Brazil,Tiradentes,Tiradentes,,BR,2017-04-21
+Norway,Søndag,Søndag,,NO,2017-04-23
+Sweden,Söndag,Söndag,,SE,2017-04-23
+Australia,Anzac Day,Anzac Day,,AU,2017-04-25
+Belarus,Радуница,Радуница,,BY,2017-04-25
+Italy,Festa della Liberazione,Festa della Liberazione,,IT,2017-04-25
+New Zealand,Anzac Day,Anzac Day,,NZ,2017-04-25
+Portugal,Dia da Liberdade,Dia da Liberdade,,PT,2017-04-25
+Netherlands,Koningsdag,Koningsdag,,NL,2017-04-27
+Slovenia,dan upora proti okupatorju,dan upora proti okupatorju,,SI,2017-04-27
+South Africa,Freedom Day,Freedom Day,,ZA,2017-04-27
+Japan,昭和の日,昭和の日,,JP,2017-04-29
+Norway,Søndag,Søndag,,NO,2017-04-30
+Sweden,Söndag,Söndag,,SE,2017-04-30
+Argentina,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,AR,2017-05-01
+Austria,Staatsfeiertag,Staatsfeiertag,,AT,2017-05-01
+Belarus,Праздник труда,Праздник труда,,BY,2017-05-01
+Belgium,Dag van de Arbeid,Dag van de Arbeid,,BE,2017-05-01
+Brazil,Dia Mundial do Trabalho,Dia Mundial do Trabalho,,BR,2017-05-01
+Colombia,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,CO,2017-05-01
+Croatia,Međunarodni praznik rada,Međunarodni praznik rada,,HR,2017-05-01
+Czech,Svátek práce,Svátek práce,,CZ,2017-05-01
+England,May Day,May Day,,,2017-05-01
+Finland,Vappu,Vappu,,FI,2017-05-01
+France,Fête du Travail,Fête du Travail,,FR,2017-05-01
+Germany,Erster Mai,Erster Mai,,DE,2017-05-01
+Hungary,A Munka ünnepe,A Munka ünnepe,,HU,2017-05-01
+India,Labour Day,Labour Day,False,IN,2017-05-01
+Ireland,May Day,May Day,,IE,2017-05-01
+Isle of Man,May Day,May Day,,IM,2017-05-01
+Italy,Festa dei Lavoratori,Festa dei Lavoratori,,IT,2017-05-01
+Mexico,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,MX,2017-05-01
+Northern Ireland,May Day,May Day,,,2017-05-01
+Norway,Arbeidernes dag,Arbeidernes dag,,NO,2017-05-01
+Poland,Święto Państwowe,Święto Państwowe,,PL,2017-05-01
+Portugal,Dia do Trabalhador,Dia do Trabalhador,,PT,2017-05-01
+Scotland,May Day,May Day,,,2017-05-01
+Slovenia,praznik dela,praznik dela,,SI,2017-05-01
+South Africa,Workers' Day,Workers' Day,,ZA,2017-05-01
+Spain,Día del Trabajador,Día del Trabajador,,ES,2017-05-01
+Sweden,Första maj,Första maj,,SE,2017-05-01
+Ukraine,День міжнародної солідарності трудящих,День міжнародної солідарності трудящих,,UA,2017-05-01
+United Kingdom,May Day,May Day,True,GB,2017-05-01
+Wales,May Day,May Day,,,2017-05-01
+Slovenia,praznik dela,praznik dela,,SI,2017-05-02
+Ukraine,День міжнародної солідарності трудящих,День міжнародної солідарності трудящих,,UA,2017-05-02
+Japan,憲法記念日,憲法記念日,,JP,2017-05-03
+Poland,Święto Narodowe Trzeciego Maja,Święto Narodowe Trzeciego Maja,,PL,2017-05-03
+Japan,みどりの日,みどりの日,,JP,2017-05-04
+Japan,こどもの日,こどもの日,,JP,2017-05-05
+Norway,Søndag,Søndag,,NO,2017-05-07
+Sweden,Söndag,Söndag,,SE,2017-05-07
+Czech,Den vítězství,Den vítězství,,CZ,2017-05-08
+France,Armistice 1945,Armistice 1945,,FR,2017-05-08
+Belarus,День Победы,День Победы,,BY,2017-05-09
+Ukraine,День перемоги,День перемоги,,UA,2017-05-09
+Denmark,Store bededag,Store bededag,,DK,2017-05-12
+Norway,Søndag,Søndag,,NO,2017-05-14
+Sweden,Söndag,Söndag,,SE,2017-05-14
+Norway,Grunnlovsdag,Grunnlovsdag,,NO,2017-05-17
+Norway,Søndag,Søndag,,NO,2017-05-21
+Sweden,Söndag,Söndag,,SE,2017-05-21
+Canada,Victoria Day,Victoria Day,,CA,2017-05-22
+Argentina,Día de la Revolucion de Mayo [May Revolution Day],Día de la Revolucion de Mayo [May Revolution Day],,AR,2017-05-25
+Austria,Christi Himmelfahrt,Christi Himmelfahrt,,AT,2017-05-25
+Belgium,O.L.H. Hemelvaart,O.L.H. Hemelvaart,,BE,2017-05-25
+Denmark,Kristi himmelfartsdag,Kristi himmelfartsdag,,DK,2017-05-25
+Finland,Helatorstai,Helatorstai,,FI,2017-05-25
+France,Ascension,Ascension,,FR,2017-05-25
+Germany,Christi Himmelfahrt,Christi Himmelfahrt,,DE,2017-05-25
+Netherlands,Hemelvaart,Hemelvaart,,NL,2017-05-25
+Norway,Kristi himmelfartsdag,Kristi himmelfartsdag,,NO,2017-05-25
+Sweden,Kristi himmelsfärdsdag,Kristi himmelsfärdsdag,,SE,2017-05-25
+Switzerland,Auffahrt,Auffahrt,,CH,2017-05-25
+Norway,Søndag,Søndag,,NO,2017-05-28
+Sweden,Söndag,Söndag,,SE,2017-05-28
+Colombia,Ascensión del señor [Ascension of Jesus](Observed),Ascensión del señor [Ascension of Jesus],,CO,2017-05-29
+England,Spring Bank Holiday,Spring Bank Holiday,,,2017-05-29
+Isle of Man,Spring Bank Holiday,Spring Bank Holiday,,IM,2017-05-29
+Northern Ireland,Spring Bank Holiday,Spring Bank Holiday,,,2017-05-29
+Scotland,Spring Bank Holiday,Spring Bank Holiday,,,2017-05-29
+United Kingdom,Spring Bank Holiday,Spring Bank Holiday,True,GB,2017-05-29
+United States,Memorial Day,Memorial Day,True,US,2017-05-29
+Wales,Spring Bank Holiday,Spring Bank Holiday,,,2017-05-29
+Isle of Man,TT Bank Holiday,TT Bank Holiday,,IM,2017-06-02
+Italy,Festa della Repubblica,Festa della Repubblica,,IT,2017-06-02
+Belgium,Pinksteren,Pinksteren,,BE,2017-06-04
+Denmark,Pinsedag,Pinsedag,,DK,2017-06-04
+Finland,Helluntaipäivä,Helluntaipäivä,,FI,2017-06-04
+Hungary,Pünkösd,Pünkösd,,HU,2017-06-04
+Netherlands,Eerste Pinksterdag,Eerste Pinksterdag,,NL,2017-06-04
+Norway,"Første pinsedag, Søndag","Første pinsedag, Søndag",,NO,2017-06-04
+Poland,Zielone Świątki,Zielone Świątki,,PL,2017-06-04
+Sweden,"Pingstdagen, Söndag","Pingstdagen, Söndag",,SE,2017-06-04
+Switzerland,Pfingsten,Pfingsten,,CH,2017-06-04
+Ukraine,Трійця,Трійця,,UA,2017-06-04
+Austria,Pfingstmontag,Pfingstmontag,,AT,2017-06-05
+Belgium,Pinkstermaandag,Pinkstermaandag,,BE,2017-06-05
+Denmark,Anden pinsedag,Anden pinsedag,,DK,2017-06-05
+France,Lundi de Pentecôte,Lundi de Pentecôte,,FR,2017-06-05
+Germany,Pfingstmontag,Pfingstmontag,,DE,2017-06-05
+Hungary,Pünkösdhétfő,Pünkösdhétfő,,HU,2017-06-05
+Ireland,June Bank Holiday,June Bank Holiday,,IE,2017-06-05
+Netherlands,Tweede Pinksterdag,Tweede Pinksterdag,,NL,2017-06-05
+New Zealand,Queen's Birthday,Queen's Birthday,,NZ,2017-06-05
+Norway,Andre pinsedag,Andre pinsedag,,NO,2017-06-05
+Switzerland,Pfingstmontag,Pfingstmontag,,CH,2017-06-05
+Sweden,Sveriges nationaldag,Sveriges nationaldag,,SE,2017-06-06
+Portugal,Dia de Portugal,Dia de Portugal,,PT,2017-06-10
+Norway,Søndag,Søndag,,NO,2017-06-11
+Sweden,Söndag,Söndag,,SE,2017-06-11
+Austria,Fronleichnam,Fronleichnam,,AT,2017-06-15
+Brazil,Corpus Christi,Corpus Christi,,BR,2017-06-15
+Croatia,Tijelovo,Tijelovo,,HR,2017-06-15
+Poland,Dzień Bożego Ciała,Dzień Bożego Ciała,,PL,2017-06-15
+Portugal,Corpo de Deus,Corpo de Deus,,PT,2017-06-15
+South Africa,Youth Day,Youth Day,,ZA,2017-06-16
+Argentina,Día Pase a la Inmortalidad del General Martín Miguel de Güemes [Day Pass to the Immortality of General Martín Miguel de Güemes],Día Pase a la Inmortalidad del General Martín Miguel de Güemes [Day Pass to the Immortality of General Martín Miguel de Güemes],,AR,2017-06-17
+Norway,Søndag,Søndag,,NO,2017-06-18
+Sweden,Söndag,Söndag,,SE,2017-06-18
+Colombia,Corpus Christi [Corpus Christi](Observed),Corpus Christi [Corpus Christi],,CO,2017-06-19
+Argentina,Día Pase a la Inmortalidad del General D. Manuel Belgrano [Day Pass to the Immortality of General D. Manuel Belgrano],Día Pase a la Inmortalidad del General D. Manuel Belgrano [Day Pass to the Immortality of General D. Manuel Belgrano],,AR,2017-06-20
+Croatia,Dan antifašističke borbe,Dan antifašističke borbe,,HR,2017-06-22
+Finland,Juhannusaatto,Juhannusaatto,,FI,2017-06-23
+Sweden,Midsommarafton,Midsommarafton,,SE,2017-06-23
+Finland,Juhannuspäivä,Juhannuspäivä,,FI,2017-06-24
+Sweden,Midsommardagen,Midsommardagen,,SE,2017-06-24
+Croatia,Dan državnosti,Dan državnosti,,HR,2017-06-25
+Norway,Søndag,Søndag,,NO,2017-06-25
+Slovenia,dan državnosti,dan državnosti,,SI,2017-06-25
+Sweden,Söndag,Söndag,,SE,2017-06-25
+Colombia,Sagrado Corazón [Sacred Heart](Observed),Sagrado Corazón [Sacred Heart],,CO,2017-06-26
+Ukraine,День Конституції України,День Конституції України,,UA,2017-06-28
+Canada,Canada Day,Canada Day,,CA,2017-07-01
+Norway,Søndag,Søndag,,NO,2017-07-02
+Sweden,Söndag,Söndag,,SE,2017-07-02
+Belarus,День Независимости Республики Беларусь (День Республики),День Независимости Республики Беларусь (День Республики),,BY,2017-07-03
+Canada,Canada Day (Observed),Canada Day,,CA,2017-07-03
+Colombia,San Pedro y San Pablo [Saint Peter and Saint Paul](Observed),San Pedro y San Pablo [Saint Peter and Saint Paul],,CO,2017-07-03
+United States,Independence Day,Independence Day,True,US,2017-07-04
+Czech,Den slovanských věrozvěstů Cyrila a Metoděje,Den slovanských věrozvěstů Cyrila a Metoděje,,CZ,2017-07-05
+Isle of Man,Tynwald Day,Tynwald Day,,IM,2017-07-05
+Czech,Den upálení mistra Jana Husa,Den upálení mistra Jana Husa,,CZ,2017-07-06
+Argentina,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,AR,2017-07-09
+Norway,Søndag,Søndag,,NO,2017-07-09
+Sweden,Söndag,Söndag,,SE,2017-07-09
+Northern Ireland,Battle of the Boyne,Battle of the Boyne,,,2017-07-12
+United Kingdom,Battle of the Boyne [Northern Ireland],Battle of the Boyne,False,GB,2017-07-12
+France,Fête nationale,Fête nationale,,FR,2017-07-14
+Norway,Søndag,Søndag,,NO,2017-07-16
+Sweden,Söndag,Söndag,,SE,2017-07-16
+Japan,海の日,海の日,,JP,2017-07-17
+Colombia,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,CO,2017-07-20
+Belgium,Nationale feestdag,Nationale feestdag,,BE,2017-07-21
+Norway,Søndag,Søndag,,NO,2017-07-23
+Sweden,Söndag,Söndag,,SE,2017-07-23
+Norway,Søndag,Søndag,,NO,2017-07-30
+Sweden,Söndag,Söndag,,SE,2017-07-30
+Switzerland,Nationalfeiertag,Nationalfeiertag,,CH,2017-08-01
+Croatia,Dan pobjede i domovinske zahvalnosti,Dan pobjede i domovinske zahvalnosti,,HR,2017-08-05
+Norway,Søndag,Søndag,,NO,2017-08-06
+Sweden,Söndag,Söndag,,SE,2017-08-06
+Canada,Civic Holiday,Civic Holiday,,CA,2017-08-07
+Colombia,Batalla de Boyacá [Battle of Boyacá],Batalla de Boyacá [Battle of Boyacá],,CO,2017-08-07
+Ireland,Summer Bank Holiday,Summer Bank Holiday,,IE,2017-08-07
+Scotland,Summer Bank Holiday,Summer Bank Holiday,,,2017-08-07
+United Kingdom,Summer Bank Holiday [Scotland],Summer Bank Holiday,False,GB,2017-08-07
+South Africa,National Women's Day,National Women's Day,,ZA,2017-08-09
+Japan,山の日,山の日,,JP,2017-08-11
+Norway,Søndag,Søndag,,NO,2017-08-13
+Sweden,Söndag,Söndag,,SE,2017-08-13
+Austria,Mariä Himmelfahrt,Mariä Himmelfahrt,,AT,2017-08-15
+Belgium,O.L.V. Hemelvaart,O.L.V. Hemelvaart,,BE,2017-08-15
+Croatia,Velika Gospa,Velika Gospa,,HR,2017-08-15
+France,Assomption,Assomption,,FR,2017-08-15
+India,Independence Day,Independence Day,True,IN,2017-08-15
+Italy,Assunzione della Vergine,Assunzione della Vergine,,IT,2017-08-15
+Poland,Wniebowzięcie Najświętszej Marii Panny,Wniebowzięcie Najświętszej Marii Panny,,PL,2017-08-15
+Portugal,Assunção de Nossa Senhora,Assunção de Nossa Senhora,,PT,2017-08-15
+Slovenia,Marijino vnebovzetje,Marijino vnebovzetje,,SI,2017-08-15
+Spain,Asunción de la Virgen,Asunción de la Virgen,,ES,2017-08-15
+Argentina,Día Pase a la Inmortalidad del General D. José de San Martin [Day Pass to the Immortality of General D. José de San Martin],Día Pase a la Inmortalidad del General D. José de San Martin [Day Pass to the Immortality of General D. José de San Martin],,AR,2017-08-17
+Hungary,Az államalapítás ünnepe,Az államalapítás ünnepe,,HU,2017-08-20
+Norway,Søndag,Søndag,,NO,2017-08-20
+Sweden,Söndag,Söndag,,SE,2017-08-20
+Colombia,La Asunción [Assumption of Mary](Observed),La Asunción [Assumption of Mary],,CO,2017-08-21
+Ukraine,День незалежності України,День незалежності України,,UA,2017-08-24
+Norway,Søndag,Søndag,,NO,2017-08-27
+Sweden,Söndag,Söndag,,SE,2017-08-27
+England,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2017-08-28
+Isle of Man,Late Summer Bank Holiday,Late Summer Bank Holiday,,IM,2017-08-28
+Northern Ireland,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2017-08-28
+United Kingdom,"Late Summer Bank Holiday [England, Wales, Northern Ireland]",Late Summer Bank Holiday,True,GB,2017-08-28
+Wales,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2017-08-28
+Norway,Søndag,Søndag,,NO,2017-09-03
+Sweden,Söndag,Söndag,,SE,2017-09-03
+Canada,Labour Day,Labour Day,,CA,2017-09-04
+United States,Labor Day,Labor Day,True,US,2017-09-04
+Brazil,Independência do Brasil,Independência do Brasil,,BR,2017-09-07
+Norway,Søndag,Søndag,,NO,2017-09-10
+Sweden,Söndag,Söndag,,SE,2017-09-10
+Mexico,Día de la Independencia [Independence Day] (Observed),Día de la Independencia [Independence Day],,MX,2017-09-15
+Mexico,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,MX,2017-09-16
+Norway,Søndag,Søndag,,NO,2017-09-17
+Sweden,Söndag,Söndag,,SE,2017-09-17
+Japan,敬老の日,敬老の日,,JP,2017-09-18
+Japan,秋分の日,秋分の日,,JP,2017-09-23
+Norway,Søndag,Søndag,,NO,2017-09-24
+South Africa,Heritage Day,Heritage Day,,ZA,2017-09-24
+Sweden,Söndag,Söndag,,SE,2017-09-24
+South Africa,Heritage Day (Observed),Heritage Day,,ZA,2017-09-25
+Czech,Den české státnosti,Den české státnosti,,CZ,2017-09-28
+Norway,Søndag,Søndag,,NO,2017-10-01
+Sweden,Söndag,Söndag,,SE,2017-10-01
+India,Gandhi Jayanti,Gandhi Jayanti,True,IN,2017-10-02
+Germany,Tag der Deutschen Einheit,Tag der Deutschen Einheit,,DE,2017-10-03
+Portugal,Implantação da República,Implantação da República,,PT,2017-10-05
+Croatia,Dan neovisnosti,Dan neovisnosti,,HR,2017-10-08
+Norway,Søndag,Søndag,,NO,2017-10-08
+Sweden,Söndag,Söndag,,SE,2017-10-08
+Canada,Thanksgiving,Thanksgiving,,CA,2017-10-09
+Japan,体育の日,体育の日,,JP,2017-10-09
+United States,Columbus Day,Columbus Day,False,US,2017-10-09
+Argentina,Día del Respeto a la Diversidad Cultural [Respect for Cultural Diversity Day],Día del Respeto a la Diversidad Cultural [Respect for Cultural Diversity Day],,AR,2017-10-12
+Brazil,Nossa Senhora Aparecida,Nossa Senhora Aparecida,,BR,2017-10-12
+Spain,Día de la Hispanidad,Día de la Hispanidad,,ES,2017-10-12
+Ukraine,День захисника України,День захисника України,,UA,2017-10-14
+Norway,Søndag,Søndag,,NO,2017-10-15
+Sweden,Söndag,Söndag,,SE,2017-10-15
+Colombia,Descubrimiento de América [Discovery of America](Observed),Descubrimiento de América [Discovery of America],,CO,2017-10-16
+Norway,Søndag,Søndag,,NO,2017-10-22
+Sweden,Söndag,Söndag,,SE,2017-10-22
+Hungary,Nemzeti ünnep,Nemzeti ünnep,,HU,2017-10-23
+New Zealand,Labour Day,Labour Day,,NZ,2017-10-23
+Austria,Nationalfeiertag,Nationalfeiertag,,AT,2017-10-26
+Czech,Den vzniku samostatného československého státu,Den vzniku samostatného československého státu,,CZ,2017-10-28
+Norway,Søndag,Søndag,,NO,2017-10-29
+Sweden,Söndag,Söndag,,SE,2017-10-29
+Ireland,October Bank Holiday,October Bank Holiday,,IE,2017-10-30
+Germany,Reformationstag,Reformationstag,,DE,2017-10-31
+Slovenia,dan reformacije,dan reformacije,,SI,2017-10-31
+Austria,Allerheiligen,Allerheiligen,,AT,2017-11-01
+Belgium,Allerheiligen,Allerheiligen,,BE,2017-11-01
+Croatia,Svi sveti,Svi sveti,,HR,2017-11-01
+France,Toussaint,Toussaint,,FR,2017-11-01
+Hungary,Mindenszentek,Mindenszentek,,HU,2017-11-01
+Italy,Tutti i Santi,Tutti i Santi,,IT,2017-11-01
+Poland,Uroczystość Wszystkich świętych,Uroczystość Wszystkich świętych,,PL,2017-11-01
+Portugal,Dia de Todos os Santos,Dia de Todos os Santos,,PT,2017-11-01
+Slovenia,dan spomina na mrtve,dan spomina na mrtve,,SI,2017-11-01
+Spain,Todos los Santos,Todos los Santos,,ES,2017-11-01
+Brazil,Finados,Finados,,BR,2017-11-02
+Japan,文化の日,文化の日,,JP,2017-11-03
+Finland,Pyhäinpäivä,Pyhäinpäivä,,FI,2017-11-04
+Sweden,Alla helgons dag,Alla helgons dag,,SE,2017-11-04
+Norway,Søndag,Søndag,,NO,2017-11-05
+Sweden,Söndag,Söndag,,SE,2017-11-05
+Colombia,Dia de Todos los Santos [All Saint's Day](Observed),Dia de Todos los Santos [All Saint's Day],,CO,2017-11-06
+Belarus,День Октябрьской революции,День Октябрьской революции,,BY,2017-11-07
+United States,Veterans Day (Observed),Veterans Day,False,US,2017-11-10
+Belgium,Wapenstilstand,Wapenstilstand,,BE,2017-11-11
+France,Armistice 1918,Armistice 1918,,FR,2017-11-11
+Poland,Narodowe Święto Niepodległości,Narodowe Święto Niepodległości,,PL,2017-11-11
+United States,Veterans Day,Veterans Day,False,US,2017-11-11
+Norway,Søndag,Søndag,,NO,2017-11-12
+Sweden,Söndag,Söndag,,SE,2017-11-12
+Colombia,Independencia de Cartagena [Independence of Cartagena](Observed),Independencia de Cartagena [Independence of Cartagena],,CO,2017-11-13
+Brazil,Proclamação da República,Proclamação da República,,BR,2017-11-15
+Czech,Den boje za svobodu a demokracii,Den boje za svobodu a demokracii,,CZ,2017-11-17
+Norway,Søndag,Søndag,,NO,2017-11-19
+Sweden,Söndag,Söndag,,SE,2017-11-19
+Argentina,Día Nacional de la Soberanía [National Sovereignty Day],Día Nacional de la Soberanía [National Sovereignty Day],,AR,2017-11-20
+Mexico,Día de la Revolución [Revolution Day] (Observed),Día de la Revolución [Revolution Day],,MX,2017-11-20
+Japan,勤労感謝の日,勤労感謝の日,,JP,2017-11-23
+United States,Thanksgiving,Thanksgiving,True,US,2017-11-23
+Norway,Søndag,Søndag,,NO,2017-11-26
+Sweden,Söndag,Söndag,,SE,2017-11-26
+Scotland,St. Andrew's Day,St. Andrew's Day,,,2017-11-30
+United Kingdom,St. Andrew's Day [Scotland],St. Andrew's Day,False,GB,2017-11-30
+Portugal,Restauração da Independência,Restauração da Independência,,PT,2017-12-01
+Norway,Søndag,Søndag,,NO,2017-12-03
+Sweden,Söndag,Söndag,,SE,2017-12-03
+Finland,Itsenäisyyspäivä,Itsenäisyyspäivä,,FI,2017-12-06
+Spain,Día de la constitución Española,Día de la constitución Española,,ES,2017-12-06
+Argentina,La Inmaculada Concepción [Immaculate Conception],La Inmaculada Concepción [Immaculate Conception],,AR,2017-12-08
+Austria,Mariä Empfängnis,Mariä Empfängnis,,AT,2017-12-08
+Colombia,La Inmaculada Concepción [Immaculate Conception],La Inmaculada Concepción [Immaculate Conception],,CO,2017-12-08
+Italy,Immacolata Concezione,Immacolata Concezione,,IT,2017-12-08
+Portugal,Imaculada Conceição,Imaculada Conceição,,PT,2017-12-08
+Spain,La Inmaculada Concepción,La Inmaculada Concepción,,ES,2017-12-08
+Norway,Søndag,Søndag,,NO,2017-12-10
+Sweden,Söndag,Söndag,,SE,2017-12-10
+South Africa,Day of Reconciliation,Day of Reconciliation,,ZA,2017-12-16
+Norway,Søndag,Søndag,,NO,2017-12-17
+Sweden,Söndag,Söndag,,SE,2017-12-17
+Japan,天皇誕生日,天皇誕生日,,JP,2017-12-23
+Czech,Štědrý den,Štědrý den,,CZ,2017-12-24
+Finland,Jouluaatto,Jouluaatto,,FI,2017-12-24
+Norway,Søndag,Søndag,,NO,2017-12-24
+Sweden,"Julafton, Söndag","Julafton, Söndag",,SE,2017-12-24
+Argentina,Navidad [Christmas],Navidad [Christmas],,AR,2017-12-25
+Australia,Christmas Day,Christmas Day,,AU,2017-12-25
+Austria,Christtag,Christtag,,AT,2017-12-25
+Belarus,Рождество Христово (католическое Рождество),Рождество Христово (католическое Рождество),,BY,2017-12-25
+Belgium,Kerstmis,Kerstmis,,BE,2017-12-25
+Brazil,Natal,Natal,,BR,2017-12-25
+Canada,Christmas Day,Christmas Day,,CA,2017-12-25
+Colombia,Navidad [Christmas],Navidad [Christmas],,CO,2017-12-25
+Croatia,Božić,Božić,,HR,2017-12-25
+Czech,1. svátek vánoční,1. svátek vánoční,,CZ,2017-12-25
+Denmark,Juledag,Juledag,,DK,2017-12-25
+England,Christmas Day,Christmas Day,,,2017-12-25
+Finland,Joulupäivä,Joulupäivä,,FI,2017-12-25
+France,Noël,Noël,,FR,2017-12-25
+Germany,Erster Weihnachtstag,Erster Weihnachtstag,,DE,2017-12-25
+Hungary,Karácsony,Karácsony,,HU,2017-12-25
+India,Christmas,Christmas,False,IN,2017-12-25
+Ireland,Christmas Day,Christmas Day,,IE,2017-12-25
+Isle of Man,Christmas Day,Christmas Day,,IM,2017-12-25
+Italy,Natale,Natale,,IT,2017-12-25
+Mexico,Navidad [Christmas],Navidad [Christmas],,MX,2017-12-25
+Netherlands,Eerste Kerstdag,Eerste Kerstdag,,NL,2017-12-25
+New Zealand,Christmas Day,Christmas Day,,NZ,2017-12-25
+Northern Ireland,Christmas Day,Christmas Day,,,2017-12-25
+Norway,Første juledag,Første juledag,,NO,2017-12-25
+Poland,Boże Narodzenie (pierwszy dzień),Boże Narodzenie (pierwszy dzień),,PL,2017-12-25
+Portugal,Dia de Natal,Dia de Natal,,PT,2017-12-25
+Scotland,Christmas Day,Christmas Day,,,2017-12-25
+Slovenia,Božič,Božič,,SI,2017-12-25
+South Africa,Christmas Day,Christmas Day,,ZA,2017-12-25
+Spain,Navidad,Navidad,,ES,2017-12-25
+Sweden,Juldagen,Juldagen,,SE,2017-12-25
+Switzerland,Weihnachten,Weihnachten,,CH,2017-12-25
+Ukraine,Різдво Христове (католицьке),Різдво Христове (католицьке),,UA,2017-12-25
+United Kingdom,Christmas Day,Christmas Day,True,GB,2017-12-25
+United States,Christmas Day,Christmas Day,True,US,2017-12-25
+Wales,Christmas Day,Christmas Day,,,2017-12-25
+Australia,Boxing Day,Boxing Day,,AU,2017-12-26
+Austria,Stefanitag,Stefanitag,,AT,2017-12-26
+Canada,Boxing Day,Boxing Day,,CA,2017-12-26
+Croatia,Sveti Stjepan,Sveti Stjepan,,HR,2017-12-26
+Czech,2. svátek vánoční,2. svátek vánoční,,CZ,2017-12-26
+Denmark,Anden juledag,Anden juledag,,DK,2017-12-26
+England,Boxing Day,Boxing Day,,,2017-12-26
+Finland,Tapaninpäivä,Tapaninpäivä,,FI,2017-12-26
+Germany,Zweiter Weihnachtstag,Zweiter Weihnachtstag,,DE,2017-12-26
+Hungary,Karácsony másnapja,Karácsony másnapja,,HU,2017-12-26
+Ireland,Boxing Day,Boxing Day,,IE,2017-12-26
+Isle of Man,Boxing Day,Boxing Day,,IM,2017-12-26
+Italy,Santo Stefano,Santo Stefano,,IT,2017-12-26
+Netherlands,Tweede Kerstdag,Tweede Kerstdag,,NL,2017-12-26
+New Zealand,Boxing Day,Boxing Day,,NZ,2017-12-26
+Northern Ireland,Boxing Day,Boxing Day,,,2017-12-26
+Norway,Andre juledag,Andre juledag,,NO,2017-12-26
+Poland,Boże Narodzenie (drugi dzień),Boże Narodzenie (drugi dzień),,PL,2017-12-26
+Scotland,Boxing Day,Boxing Day,,,2017-12-26
+Slovenia,dan samostojnosti in enotnosti,dan samostojnosti in enotnosti,,SI,2017-12-26
+South Africa,Day of Goodwill,Day of Goodwill,,ZA,2017-12-26
+Sweden,Annandag jul,Annandag jul,,SE,2017-12-26
+United Kingdom,Boxing Day,Boxing Day,True,GB,2017-12-26
+Wales,Boxing Day,Boxing Day,,,2017-12-26
+Norway,Søndag,Søndag,,NO,2017-12-31
+Sweden,"Nyårsafton, Söndag","Nyårsafton, Söndag",,SE,2017-12-31
+Argentina,Año Nuevo [New Year's Day],Año Nuevo [New Year's Day],,AR,2018-01-01
+Australia,New Year's Day,New Year's Day,,AU,2018-01-01
+Austria,Neujahr,Neujahr,,AT,2018-01-01
+Belarus,Новый год,Новый год,,BY,2018-01-01
+Belgium,Nieuwjaarsdag,Nieuwjaarsdag,,BE,2018-01-01
+Brazil,Ano novo,Ano novo,,BR,2018-01-01
+Canada,New Year's Day,New Year's Day,,CA,2018-01-01
+Colombia,Año Nuevo [New Year's Day],Año Nuevo [New Year's Day],,CO,2018-01-01
+Croatia,Nova Godina,Nova Godina,,HR,2018-01-01
+Czech,Den obnovy samostatného českého státu,Den obnovy samostatného českého státu,,CZ,2018-01-01
+Denmark,Nytårsdag,Nytårsdag,,DK,2018-01-01
+England,New Year's Day,New Year's Day,,,2018-01-01
+Finland,Uudenvuodenpäivä,Uudenvuodenpäivä,,FI,2018-01-01
+France,Jour de l'an,Jour de l'an,,FR,2018-01-01
+Germany,Neujahr,Neujahr,,DE,2018-01-01
+Hungary,Újév,Újév,,HU,2018-01-01
+Ireland,New Year's Day,New Year's Day,,IE,2018-01-01
+Isle of Man,New Year's Day,New Year's Day,,IM,2018-01-01
+Italy,Capodanno,Capodanno,,IT,2018-01-01
+Japan,元日,元日,,JP,2018-01-01
+Mexico,Año Nuevo [New Year's Day],Año Nuevo [New Year's Day],,MX,2018-01-01
+Netherlands,Nieuwjaarsdag,Nieuwjaarsdag,,NL,2018-01-01
+New Zealand,New Year's Day,New Year's Day,,NZ,2018-01-01
+Northern Ireland,New Year's Day,New Year's Day,,,2018-01-01
+Norway,Første nyttårsdag,Første nyttårsdag,,NO,2018-01-01
+Poland,Nowy Rok,Nowy Rok,,PL,2018-01-01
+Portugal,Ano Novo,Ano Novo,,PT,2018-01-01
+Scotland,New Year's Day,New Year's Day,,,2018-01-01
+Slovenia,novo leto,novo leto,,SI,2018-01-01
+South Africa,New Year's Day,New Year's Day,,ZA,2018-01-01
+Spain,Año nuevo,Año nuevo,,ES,2018-01-01
+Sweden,Nyårsdagen,Nyårsdagen,,SE,2018-01-01
+Switzerland,Neujahrestag,Neujahrestag,,CH,2018-01-01
+Ukraine,Новий рік,Новий рік,,UA,2018-01-01
+United Kingdom,New Year's Day,New Year's Day,True,GB,2018-01-01
+United States,New Year's Day,New Year's Day,True,US,2018-01-01
+Wales,New Year's Day,New Year's Day,,,2018-01-01
+New Zealand,Day after New Year's Day,Day after New Year's Day,,NZ,2018-01-02
+Scotland,New Year Holiday,New Year Holiday,,,2018-01-02
+Slovenia,novo leto,novo leto,,SI,2018-01-02
+United Kingdom,New Year Holiday [Scotland],New Year Holiday,True,GB,2018-01-02
+Austria,Heilige Drei Könige,Heilige Drei Könige,,AT,2018-01-06
+Croatia,Sveta tri kralja,Sveta tri kralja,,HR,2018-01-06
+Finland,Loppiainen,Loppiainen,,FI,2018-01-06
+Italy,Epifania del Signore,Epifania del Signore,,IT,2018-01-06
+Poland,Święto Trzech Króli,Święto Trzech Króli,,PL,2018-01-06
+Spain,Epifanía del Señor,Epifanía del Señor,,ES,2018-01-06
+Sweden,Trettondedag jul,Trettondedag jul,,SE,2018-01-06
+Belarus,Рождество Христово (православное Рождество),Рождество Христово (православное Рождество),,BY,2018-01-07
+Norway,Søndag,Søndag,,NO,2018-01-07
+Sweden,Söndag,Söndag,,SE,2018-01-07
+Ukraine,Різдво Христове (православне),Різдво Христове (православне),,UA,2018-01-07
+Colombia,Día de los Reyes Magos [Epiphany](Observed),Día de los Reyes Magos [Epiphany],,CO,2018-01-08
+Japan,成人の日,成人の日,,JP,2018-01-08
+India,Makar Sankranti / Pongal,Makar Sankranti / Pongal,False,IN,2018-01-14
+Norway,Søndag,Søndag,,NO,2018-01-14
+Sweden,Söndag,Söndag,,SE,2018-01-14
+United States,Martin Luther King Jr. Day,Martin Luther King Jr. Day,,US,2018-01-15
+Norway,Søndag,Søndag,,NO,2018-01-21
+Sweden,Söndag,Söndag,,SE,2018-01-21
+Australia,Australia Day,Australia Day,,AU,2018-01-26
+India,Republic Day,Republic Day,True,IN,2018-01-26
+Norway,Søndag,Søndag,,NO,2018-01-28
+Sweden,Söndag,Söndag,,SE,2018-01-28
+Norway,Søndag,Søndag,,NO,2018-02-04
+Sweden,Söndag,Söndag,,SE,2018-02-04
+Mexico,Día de la Constitución [Constitution Day] (Observed),Día de la Constitución [Constitution Day],,MX,2018-02-05
+New Zealand,Waitangi Day,Waitangi Day,,NZ,2018-02-06
+Slovenia,Prešernov dan,Prešernov dan,,SI,2018-02-08
+Japan,建国記念の日,建国記念の日,,JP,2018-02-11
+Norway,Søndag,Søndag,,NO,2018-02-11
+Sweden,Söndag,Söndag,,SE,2018-02-11
+Argentina,Día de Carnaval [Carnival's Day],Día de Carnaval [Carnival's Day],,AR,2018-02-12
+Japan,振替休日,振替休日,,JP,2018-02-12
+Argentina,Día de Carnaval [Carnival's Day],Día de Carnaval [Carnival's Day],,AR,2018-02-13
+Brazil,Carnaval,Carnaval,,BR,2018-02-13
+Brazil,Quarta-feira de cinzas (Início da Quaresma),Quarta-feira de cinzas (Início da Quaresma),,BR,2018-02-14
+Norway,Søndag,Søndag,,NO,2018-02-18
+Sweden,Söndag,Söndag,,SE,2018-02-18
+Canada,Family Day,Family Day,,CA,2018-02-19
+United States,Washington's Birthday,Washington's Birthday,True,US,2018-02-19
+Norway,Søndag,Søndag,,NO,2018-02-25
+Sweden,Söndag,Söndag,,SE,2018-02-25
+Norway,Søndag,Søndag,,NO,2018-03-04
+Sweden,Söndag,Söndag,,SE,2018-03-04
+Belarus,День женщин,День женщин,,BY,2018-03-08
+Ukraine,Міжнародний жіночий день,Міжнародний жіночий день,,UA,2018-03-08
+Norway,Søndag,Søndag,,NO,2018-03-11
+Sweden,Söndag,Söndag,,SE,2018-03-11
+Hungary,Nemzeti ünnep,Nemzeti ünnep,,HU,2018-03-15
+Hungary,Nemzeti ünnep utáni pihenőnap,Nemzeti ünnep utáni pihenőnap,,HU,2018-03-16
+Ireland,St. Patrick's Day,St. Patrick's Day,,IE,2018-03-17
+Northern Ireland,St. Patrick's Day,St. Patrick's Day,,,2018-03-17
+United Kingdom,St. Patrick's Day [Northern Ireland],St. Patrick's Day,False,GB,2018-03-17
+Norway,Søndag,Søndag,,NO,2018-03-18
+Sweden,Söndag,Söndag,,SE,2018-03-18
+Colombia,Día de San José [Saint Joseph's Day],Día de San José [Saint Joseph's Day],,CO,2018-03-19
+Ireland,St. Patrick's Day (Observed),St. Patrick's Day,,IE,2018-03-19
+Mexico,Natalicio de Benito Juárez [Benito Juárez's birthday] (Observed),Natalicio de Benito Juárez [Benito Juárez's birthday],,MX,2018-03-19
+Northern Ireland,St. Patrick's Day (Observed),St. Patrick's Day,,,2018-03-19
+United Kingdom,St. Patrick's Day [Northern Ireland] (Observed),St. Patrick's Day,False,GB,2018-03-19
+Japan,春分の日,春分の日,,JP,2018-03-21
+Mexico,Natalicio de Benito Juárez [Benito Juárez's birthday],Natalicio de Benito Juárez [Benito Juárez's birthday],,MX,2018-03-21
+South Africa,Human Rights Day,Human Rights Day,,ZA,2018-03-21
+Argentina,Día Nacional de la Memoria por la Verdad y la Justicia [Memory's National Day for the Truth and Justice],Día Nacional de la Memoria por la Verdad y la Justicia [Memory's National Day for the Truth and Justice],,AR,2018-03-24
+Denmark,Palmesøndag,Palmesøndag,,DK,2018-03-25
+Norway,Søndag,Søndag,,NO,2018-03-25
+Sweden,Söndag,Söndag,,SE,2018-03-25
+Argentina,Semana Santa (Jueves Santo)  [Holy day (Holy Thursday)],Semana Santa (Jueves Santo)  [Holy day (Holy Thursday)],,AR,2018-03-29
+Colombia,Jueves Santo [Maundy Thursday],Jueves Santo [Maundy Thursday],,CO,2018-03-29
+Denmark,Skærtorsdag,Skærtorsdag,,DK,2018-03-29
+Norway,Skjærtorsdag,Skjærtorsdag,,NO,2018-03-29
+Argentina,Semana Santa (Viernes Santo)  [Holy day (Holy Friday)],Semana Santa (Viernes Santo)  [Holy day (Holy Friday)],,AR,2018-03-30
+Australia,Good Friday,Good Friday,,AU,2018-03-30
+Brazil,Sexta-feira Santa,Sexta-feira Santa,,BR,2018-03-30
+Canada,Good Friday,Good Friday,,CA,2018-03-30
+Colombia,Viernes Santo [Good Friday],Viernes Santo [Good Friday],,CO,2018-03-30
+Czech,Velký pátek,Velký pátek,,CZ,2018-03-30
+Denmark,Langfredag,Langfredag,,DK,2018-03-30
+England,Good Friday,Good Friday,,,2018-03-30
+Finland,Pitkäperjantai,Pitkäperjantai,,FI,2018-03-30
+Germany,Karfreitag,Karfreitag,,DE,2018-03-30
+Hungary,Nagypéntek,Nagypéntek,,HU,2018-03-30
+Isle of Man,Good Friday,Good Friday,,IM,2018-03-30
+Netherlands,Goede Vrijdag,Goede Vrijdag,,NL,2018-03-30
+New Zealand,Good Friday,Good Friday,,NZ,2018-03-30
+Northern Ireland,Good Friday,Good Friday,,,2018-03-30
+Norway,Langfredag,Langfredag,,NO,2018-03-30
+Portugal,Sexta-feira Santa,Sexta-feira Santa,,PT,2018-03-30
+Scotland,Good Friday,Good Friday,,,2018-03-30
+South Africa,Good Friday,Good Friday,,ZA,2018-03-30
+Sweden,Långfredagen,Långfredagen,,SE,2018-03-30
+Switzerland,Karfreitag,Karfreitag,,CH,2018-03-30
+United Kingdom,Good Friday,Good Friday,True,GB,2018-03-30
+Wales,Good Friday,Good Friday,,,2018-03-30
+Argentina,Día de Pascuas [Easter Day],Día de Pascuas [Easter Day],,AR,2018-04-01
+Belgium,Pasen,Pasen,,BE,2018-04-01
+Brazil,Páscoa,Páscoa,,BR,2018-04-01
+Croatia,Uskrs,Uskrs,,HR,2018-04-01
+Denmark,Påskedag,Påskedag,,DK,2018-04-01
+Finland,Pääsiäispäivä,Pääsiäispäivä,,FI,2018-04-01
+Hungary,Húsvét,Húsvét,,HU,2018-04-01
+Italy,Pasqua di Resurrezione,Pasqua di Resurrezione,,IT,2018-04-01
+Netherlands,Eerste paasdag,Eerste paasdag,,NL,2018-04-01
+Norway,"Første påskedag, Søndag","Første påskedag, Søndag",,NO,2018-04-01
+Poland,Niedziela Wielkanocna,Niedziela Wielkanocna,,PL,2018-04-01
+Portugal,Páscoa,Páscoa,,PT,2018-04-01
+Sweden,"Påskdagen, Söndag","Påskdagen, Söndag",,SE,2018-04-01
+Switzerland,Ostern,Ostern,,CH,2018-04-01
+Argentina,Día del Veterano y de los Caidos en la Guerra de Malvinas [Veterans Day and the Fallen in the Malvinas War],Día del Veterano y de los Caidos en la Guerra de Malvinas [Veterans Day and the Fallen in the Malvinas War],,AR,2018-04-02
+Australia,Easter Monday,Easter Monday,,AU,2018-04-02
+Austria,Ostermontag,Ostermontag,,AT,2018-04-02
+Belgium,Paasmaandag,Paasmaandag,,BE,2018-04-02
+Croatia,Uskrsni ponedjeljak,Uskrsni ponedjeljak,,HR,2018-04-02
+Czech,Velikonoční pondělí,Velikonoční pondělí,,CZ,2018-04-02
+Denmark,Anden påskedag,Anden påskedag,,DK,2018-04-02
+England,Easter Monday,Easter Monday,,,2018-04-02
+Finland,2. pääsiäispäivä,2. pääsiäispäivä,,FI,2018-04-02
+France,Lundi de Pâques,Lundi de Pâques,,FR,2018-04-02
+Germany,Ostermontag,Ostermontag,,DE,2018-04-02
+Hungary,Húsvét Hétfő,Húsvét Hétfő,,HU,2018-04-02
+Ireland,Easter Monday,Easter Monday,,IE,2018-04-02
+Isle of Man,Easter Monday,Easter Monday,,IM,2018-04-02
+Italy,Lunedì dell'Angelo,Lunedì dell'Angelo,,IT,2018-04-02
+Netherlands,Tweede paasdag,Tweede paasdag,,NL,2018-04-02
+New Zealand,Easter Monday,Easter Monday,,NZ,2018-04-02
+Northern Ireland,Easter Monday,Easter Monday,,,2018-04-02
+Norway,Andre påskedag,Andre påskedag,,NO,2018-04-02
+Poland,Poniedziałek Wielkanocny,Poniedziałek Wielkanocny,,PL,2018-04-02
+Slovenia,Velikonočni ponedeljek,Velikonočni ponedeljek,,SI,2018-04-02
+South Africa,Family Day,Family Day,,ZA,2018-04-02
+Sweden,Annandag påsk,Annandag påsk,,SE,2018-04-02
+Switzerland,Ostermontag,Ostermontag,,CH,2018-04-02
+United Kingdom,"Easter Monday [England, Wales, Northern Ireland]",Easter Monday,True,GB,2018-04-02
+Wales,Easter Monday,Easter Monday,,,2018-04-02
+Norway,Søndag,Søndag,,NO,2018-04-08
+Sweden,Söndag,Söndag,,SE,2018-04-08
+Ukraine,Пасха (Великдень),Пасха (Великдень),,UA,2018-04-08
+Norway,Søndag,Søndag,,NO,2018-04-15
+Sweden,Söndag,Söndag,,SE,2018-04-15
+Belarus,Радуница,Радуница,,BY,2018-04-17
+Brazil,Tiradentes,Tiradentes,,BR,2018-04-21
+Norway,Søndag,Søndag,,NO,2018-04-22
+Sweden,Söndag,Söndag,,SE,2018-04-22
+Australia,Anzac Day,Anzac Day,,AU,2018-04-25
+Italy,Festa della Liberazione,Festa della Liberazione,,IT,2018-04-25
+New Zealand,Anzac Day,Anzac Day,,NZ,2018-04-25
+Portugal,Dia da Liberdade,Dia da Liberdade,,PT,2018-04-25
+Denmark,Store bededag,Store bededag,,DK,2018-04-27
+Netherlands,Koningsdag,Koningsdag,,NL,2018-04-27
+Slovenia,dan upora proti okupatorju,dan upora proti okupatorju,,SI,2018-04-27
+South Africa,Freedom Day,Freedom Day,,ZA,2018-04-27
+Japan,昭和の日,昭和の日,,JP,2018-04-29
+Norway,Søndag,Søndag,,NO,2018-04-29
+Sweden,Söndag,Söndag,,SE,2018-04-29
+Hungary,A Munka ünnepe előtti pihenőnap,A Munka ünnepe előtti pihenőnap,,HU,2018-04-30
+Japan,振替休日,振替休日,,JP,2018-04-30
+Argentina,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,AR,2018-05-01
+Austria,Staatsfeiertag,Staatsfeiertag,,AT,2018-05-01
+Belarus,Праздник труда,Праздник труда,,BY,2018-05-01
+Belgium,Dag van de Arbeid,Dag van de Arbeid,,BE,2018-05-01
+Brazil,Dia Mundial do Trabalho,Dia Mundial do Trabalho,,BR,2018-05-01
+Colombia,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,CO,2018-05-01
+Croatia,Međunarodni praznik rada,Međunarodni praznik rada,,HR,2018-05-01
+Czech,Svátek práce,Svátek práce,,CZ,2018-05-01
+Finland,Vappu,Vappu,,FI,2018-05-01
+France,Fête du Travail,Fête du Travail,,FR,2018-05-01
+Germany,Erster Mai,Erster Mai,,DE,2018-05-01
+Hungary,A Munka ünnepe,A Munka ünnepe,,HU,2018-05-01
+India,Labour Day,Labour Day,False,IN,2018-05-01
+Italy,Festa dei Lavoratori,Festa dei Lavoratori,,IT,2018-05-01
+Mexico,Día del Trabajo [Labour Day],Día del Trabajo [Labour Day],,MX,2018-05-01
+Norway,Arbeidernes dag,Arbeidernes dag,,NO,2018-05-01
+Poland,Święto Państwowe,Święto Państwowe,,PL,2018-05-01
+Portugal,Dia do Trabalhador,Dia do Trabalhador,,PT,2018-05-01
+Slovenia,praznik dela,praznik dela,,SI,2018-05-01
+South Africa,Workers' Day,Workers' Day,,ZA,2018-05-01
+Spain,Día del Trabajador,Día del Trabajador,,ES,2018-05-01
+Sweden,Första maj,Första maj,,SE,2018-05-01
+Ukraine,День праці,День праці,,UA,2018-05-01
+Slovenia,praznik dela,praznik dela,,SI,2018-05-02
+Japan,憲法記念日,憲法記念日,,JP,2018-05-03
+Poland,Święto Narodowe Trzeciego Maja,Święto Narodowe Trzeciego Maja,,PL,2018-05-03
+Japan,みどりの日,みどりの日,,JP,2018-05-04
+Japan,こどもの日,こどもの日,,JP,2018-05-05
+Norway,Søndag,Søndag,,NO,2018-05-06
+Sweden,Söndag,Söndag,,SE,2018-05-06
+England,May Day,May Day,,,2018-05-07
+Ireland,May Day,May Day,,IE,2018-05-07
+Isle of Man,May Day,May Day,,IM,2018-05-07
+Northern Ireland,May Day,May Day,,,2018-05-07
+Scotland,May Day,May Day,,,2018-05-07
+United Kingdom,May Day,May Day,True,GB,2018-05-07
+Wales,May Day,May Day,,,2018-05-07
+Czech,Den vítězství,Den vítězství,,CZ,2018-05-08
+France,Armistice 1945,Armistice 1945,,FR,2018-05-08
+Belarus,День Победы,День Победы,,BY,2018-05-09
+Ukraine,День перемоги,День перемоги,,UA,2018-05-09
+Austria,Christi Himmelfahrt,Christi Himmelfahrt,,AT,2018-05-10
+Belgium,O.L.H. Hemelvaart,O.L.H. Hemelvaart,,BE,2018-05-10
+Denmark,Kristi himmelfartsdag,Kristi himmelfartsdag,,DK,2018-05-10
+Finland,Helatorstai,Helatorstai,,FI,2018-05-10
+France,Ascension,Ascension,,FR,2018-05-10
+Germany,Christi Himmelfahrt,Christi Himmelfahrt,,DE,2018-05-10
+Netherlands,Hemelvaart,Hemelvaart,,NL,2018-05-10
+Norway,Kristi himmelfartsdag,Kristi himmelfartsdag,,NO,2018-05-10
+Sweden,Kristi himmelsfärdsdag,Kristi himmelsfärdsdag,,SE,2018-05-10
+Switzerland,Auffahrt,Auffahrt,,CH,2018-05-10
+Norway,Søndag,Søndag,,NO,2018-05-13
+Sweden,Söndag,Söndag,,SE,2018-05-13
+Colombia,Ascensión del señor [Ascension of Jesus](Observed),Ascensión del señor [Ascension of Jesus],,CO,2018-05-14
+Norway,Grunnlovsdag,Grunnlovsdag,,NO,2018-05-17
+Belgium,Pinksteren,Pinksteren,,BE,2018-05-20
+Denmark,Pinsedag,Pinsedag,,DK,2018-05-20
+Finland,Helluntaipäivä,Helluntaipäivä,,FI,2018-05-20
+Hungary,Pünkösd,Pünkösd,,HU,2018-05-20
+Netherlands,Eerste Pinksterdag,Eerste Pinksterdag,,NL,2018-05-20
+Norway,"Første pinsedag, Søndag","Første pinsedag, Søndag",,NO,2018-05-20
+Poland,Zielone Świątki,Zielone Świątki,,PL,2018-05-20
+Sweden,"Pingstdagen, Söndag","Pingstdagen, Söndag",,SE,2018-05-20
+Switzerland,Pfingsten,Pfingsten,,CH,2018-05-20
+Austria,Pfingstmontag,Pfingstmontag,,AT,2018-05-21
+Belgium,Pinkstermaandag,Pinkstermaandag,,BE,2018-05-21
+Canada,Victoria Day,Victoria Day,,CA,2018-05-21
+Denmark,Anden pinsedag,Anden pinsedag,,DK,2018-05-21
+France,Lundi de Pentecôte,Lundi de Pentecôte,,FR,2018-05-21
+Germany,Pfingstmontag,Pfingstmontag,,DE,2018-05-21
+Hungary,Pünkösdhétfő,Pünkösdhétfő,,HU,2018-05-21
+Netherlands,Tweede Pinksterdag,Tweede Pinksterdag,,NL,2018-05-21
+Norway,Andre pinsedag,Andre pinsedag,,NO,2018-05-21
+Switzerland,Pfingstmontag,Pfingstmontag,,CH,2018-05-21
+Argentina,Día de la Revolucion de Mayo [May Revolution Day],Día de la Revolucion de Mayo [May Revolution Day],,AR,2018-05-25
+Norway,Søndag,Søndag,,NO,2018-05-27
+Sweden,Söndag,Söndag,,SE,2018-05-27
+Ukraine,Трійця,Трійця,,UA,2018-05-27
+England,Spring Bank Holiday,Spring Bank Holiday,,,2018-05-28
+Isle of Man,Spring Bank Holiday,Spring Bank Holiday,,IM,2018-05-28
+Northern Ireland,Spring Bank Holiday,Spring Bank Holiday,,,2018-05-28
+Scotland,Spring Bank Holiday,Spring Bank Holiday,,,2018-05-28
+United Kingdom,Spring Bank Holiday,Spring Bank Holiday,True,GB,2018-05-28
+United States,Memorial Day,Memorial Day,True,US,2018-05-28
+Wales,Spring Bank Holiday,Spring Bank Holiday,,,2018-05-28
+Austria,Fronleichnam,Fronleichnam,,AT,2018-05-31
+Brazil,Corpus Christi,Corpus Christi,,BR,2018-05-31
+Croatia,Tijelovo,Tijelovo,,HR,2018-05-31
+Poland,Dzień Bożego Ciała,Dzień Bożego Ciała,,PL,2018-05-31
+Portugal,Corpo de Deus,Corpo de Deus,,PT,2018-05-31
+Isle of Man,TT Bank Holiday,TT Bank Holiday,,IM,2018-06-01
+Italy,Festa della Repubblica,Festa della Repubblica,,IT,2018-06-02
+Norway,Søndag,Søndag,,NO,2018-06-03
+Sweden,Söndag,Söndag,,SE,2018-06-03
+Colombia,Corpus Christi [Corpus Christi](Observed),Corpus Christi [Corpus Christi],,CO,2018-06-04
+Ireland,June Bank Holiday,June Bank Holiday,,IE,2018-06-04
+New Zealand,Queen's Birthday,Queen's Birthday,,NZ,2018-06-04
+Sweden,Sveriges nationaldag,Sveriges nationaldag,,SE,2018-06-06
+Norway,Søndag,Søndag,,NO,2018-06-10
+Portugal,Dia de Portugal,Dia de Portugal,,PT,2018-06-10
+Sweden,Söndag,Söndag,,SE,2018-06-10
+Colombia,Sagrado Corazón [Sacred Heart](Observed),Sagrado Corazón [Sacred Heart],,CO,2018-06-11
+South Africa,Youth Day,Youth Day,,ZA,2018-06-16
+Argentina,Día Pase a la Inmortalidad del General Martín Miguel de Güemes [Day Pass to the Immortality of General Martín Miguel de Güemes],Día Pase a la Inmortalidad del General Martín Miguel de Güemes [Day Pass to the Immortality of General Martín Miguel de Güemes],,AR,2018-06-17
+Norway,Søndag,Søndag,,NO,2018-06-17
+Sweden,Söndag,Söndag,,SE,2018-06-17
+Argentina,Día Pase a la Inmortalidad del General D. Manuel Belgrano [Day Pass to the Immortality of General D. Manuel Belgrano],Día Pase a la Inmortalidad del General D. Manuel Belgrano [Day Pass to the Immortality of General D. Manuel Belgrano],,AR,2018-06-20
+Croatia,Dan antifašističke borbe,Dan antifašističke borbe,,HR,2018-06-22
+Finland,Juhannusaatto,Juhannusaatto,,FI,2018-06-22
+Sweden,Midsommarafton,Midsommarafton,,SE,2018-06-22
+Finland,Juhannuspäivä,Juhannuspäivä,,FI,2018-06-23
+Sweden,Midsommardagen,Midsommardagen,,SE,2018-06-23
+Norway,Søndag,Søndag,,NO,2018-06-24
+Sweden,Söndag,Söndag,,SE,2018-06-24
+Croatia,Dan državnosti,Dan državnosti,,HR,2018-06-25
+Slovenia,dan državnosti,dan državnosti,,SI,2018-06-25
+Ukraine,День Конституції України,День Конституції України,,UA,2018-06-28
+Canada,Canada Day,Canada Day,,CA,2018-07-01
+Norway,Søndag,Søndag,,NO,2018-07-01
+Sweden,Söndag,Söndag,,SE,2018-07-01
+Canada,Canada Day (Observed),Canada Day,,CA,2018-07-02
+Colombia,San Pedro y San Pablo [Saint Peter and Saint Paul](Observed),San Pedro y San Pablo [Saint Peter and Saint Paul],,CO,2018-07-02
+Belarus,День Независимости Республики Беларусь (День Республики),День Независимости Республики Беларусь (День Республики),,BY,2018-07-03
+United States,Independence Day,Independence Day,True,US,2018-07-04
+Czech,Den slovanských věrozvěstů Cyrila a Metoděje,Den slovanských věrozvěstů Cyrila a Metoděje,,CZ,2018-07-05
+Isle of Man,Tynwald Day,Tynwald Day,,IM,2018-07-05
+Czech,Den upálení mistra Jana Husa,Den upálení mistra Jana Husa,,CZ,2018-07-06
+Norway,Søndag,Søndag,,NO,2018-07-08
+Sweden,Söndag,Söndag,,SE,2018-07-08
+Argentina,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,AR,2018-07-09
+Northern Ireland,Battle of the Boyne,Battle of the Boyne,,,2018-07-12
+United Kingdom,Battle of the Boyne [Northern Ireland],Battle of the Boyne,False,GB,2018-07-12
+France,Fête nationale,Fête nationale,,FR,2018-07-14
+Norway,Søndag,Søndag,,NO,2018-07-15
+Sweden,Söndag,Söndag,,SE,2018-07-15
+Japan,海の日,海の日,,JP,2018-07-16
+Colombia,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,CO,2018-07-20
+Belgium,Nationale feestdag,Nationale feestdag,,BE,2018-07-21
+Norway,Søndag,Søndag,,NO,2018-07-22
+Sweden,Söndag,Söndag,,SE,2018-07-22
+Norway,Søndag,Søndag,,NO,2018-07-29
+Sweden,Söndag,Söndag,,SE,2018-07-29
+Switzerland,Nationalfeiertag,Nationalfeiertag,,CH,2018-08-01
+Croatia,Dan pobjede i domovinske zahvalnosti,Dan pobjede i domovinske zahvalnosti,,HR,2018-08-05
+Norway,Søndag,Søndag,,NO,2018-08-05
+Sweden,Söndag,Söndag,,SE,2018-08-05
+Canada,Civic Holiday,Civic Holiday,,CA,2018-08-06
+Ireland,Summer Bank Holiday,Summer Bank Holiday,,IE,2018-08-06
+Scotland,Summer Bank Holiday,Summer Bank Holiday,,,2018-08-06
+United Kingdom,Summer Bank Holiday [Scotland],Summer Bank Holiday,False,GB,2018-08-06
+Colombia,Batalla de Boyacá [Battle of Boyacá],Batalla de Boyacá [Battle of Boyacá],,CO,2018-08-07
+South Africa,National Women's Day,National Women's Day,,ZA,2018-08-09
+Japan,山の日,山の日,,JP,2018-08-11
+Norway,Søndag,Søndag,,NO,2018-08-12
+Sweden,Söndag,Söndag,,SE,2018-08-12
+Austria,Mariä Himmelfahrt,Mariä Himmelfahrt,,AT,2018-08-15
+Belgium,O.L.V. Hemelvaart,O.L.V. Hemelvaart,,BE,2018-08-15
+Croatia,Velika Gospa,Velika Gospa,,HR,2018-08-15
+France,Assomption,Assomption,,FR,2018-08-15
+India,Independence Day,Independence Day,True,IN,2018-08-15
+Italy,Assunzione della Vergine,Assunzione della Vergine,,IT,2018-08-15
+Poland,Wniebowzięcie Najświętszej Marii Panny,Wniebowzięcie Najświętszej Marii Panny,,PL,2018-08-15
+Portugal,Assunção de Nossa Senhora,Assunção de Nossa Senhora,,PT,2018-08-15
+Slovenia,Marijino vnebovzetje,Marijino vnebovzetje,,SI,2018-08-15
+Spain,Asunción de la Virgen,Asunción de la Virgen,,ES,2018-08-15
+Argentina,Día Pase a la Inmortalidad del General D. José de San Martin [Day Pass to the Immortality of General D. José de San Martin],Día Pase a la Inmortalidad del General D. José de San Martin [Day Pass to the Immortality of General D. José de San Martin],,AR,2018-08-17
+Norway,Søndag,Søndag,,NO,2018-08-19
+Sweden,Söndag,Söndag,,SE,2018-08-19
+Colombia,La Asunción [Assumption of Mary](Observed),La Asunción [Assumption of Mary],,CO,2018-08-20
+Hungary,Az államalapítás ünnepe,Az államalapítás ünnepe,,HU,2018-08-20
+Ukraine,День незалежності України,День незалежності України,,UA,2018-08-24
+Norway,Søndag,Søndag,,NO,2018-08-26
+Sweden,Söndag,Söndag,,SE,2018-08-26
+England,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2018-08-27
+Isle of Man,Late Summer Bank Holiday,Late Summer Bank Holiday,,IM,2018-08-27
+Northern Ireland,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2018-08-27
+United Kingdom,"Late Summer Bank Holiday [England, Wales, Northern Ireland]",Late Summer Bank Holiday,True,GB,2018-08-27
+Wales,Late Summer Bank Holiday,Late Summer Bank Holiday,,,2018-08-27
+Norway,Søndag,Søndag,,NO,2018-09-02
+Sweden,Söndag,Söndag,,SE,2018-09-02
+Canada,Labour Day,Labour Day,,CA,2018-09-03
+United States,Labor Day,Labor Day,True,US,2018-09-03
+Brazil,Independência do Brasil,Independência do Brasil,,BR,2018-09-07
+Norway,Søndag,Søndag,,NO,2018-09-09
+Sweden,Söndag,Söndag,,SE,2018-09-09
+Mexico,Día de la Independencia [Independence Day],Día de la Independencia [Independence Day],,MX,2018-09-16
+Norway,Søndag,Søndag,,NO,2018-09-16
+Sweden,Söndag,Söndag,,SE,2018-09-16
+Japan,敬老の日,敬老の日,,JP,2018-09-17
+Mexico,Día de la Independencia [Independence Day] (Observed),Día de la Independencia [Independence Day],,MX,2018-09-17
+Japan,秋分の日,秋分の日,,JP,2018-09-23
+Norway,Søndag,Søndag,,NO,2018-09-23
+Sweden,Söndag,Söndag,,SE,2018-09-23
+Japan,振替休日,振替休日,,JP,2018-09-24
+South Africa,Heritage Day,Heritage Day,,ZA,2018-09-24
+Czech,Den české státnosti,Den české státnosti,,CZ,2018-09-28
+Norway,Søndag,Søndag,,NO,2018-09-30
+Sweden,Söndag,Söndag,,SE,2018-09-30
+India,Gandhi Jayanti,Gandhi Jayanti,True,IN,2018-10-02
+Germany,Tag der Deutschen Einheit,Tag der Deutschen Einheit,,DE,2018-10-03
+Portugal,Implantação da República,Implantação da República,,PT,2018-10-05
+Norway,Søndag,Søndag,,NO,2018-10-07
+Sweden,Söndag,Söndag,,SE,2018-10-07
+Canada,Thanksgiving,Thanksgiving,,CA,2018-10-08
+Croatia,Dan neovisnosti,Dan neovisnosti,,HR,2018-10-08
+Japan,体育の日,体育の日,,JP,2018-10-08
+United States,Columbus Day,Columbus Day,False,US,2018-10-08
+Argentina,Día del Respeto a la Diversidad Cultural [Respect for Cultural Diversity Day],Día del Respeto a la Diversidad Cultural [Respect for Cultural Diversity Day],,AR,2018-10-12
+Brazil,Nossa Senhora Aparecida,Nossa Senhora Aparecida,,BR,2018-10-12
+Spain,Día de la Hispanidad,Día de la Hispanidad,,ES,2018-10-12
+Norway,Søndag,Søndag,,NO,2018-10-14
+Sweden,Söndag,Söndag,,SE,2018-10-14
+Ukraine,День захисника України,День захисника України,,UA,2018-10-14
+Colombia,Descubrimiento de América [Discovery of America](Observed),Descubrimiento de América [Discovery of America],,CO,2018-10-15
+Norway,Søndag,Søndag,,NO,2018-10-21
+Sweden,Söndag,Söndag,,SE,2018-10-21
+Hungary,Nemzeti ünnep előtti pihenőnap,Nemzeti ünnep előtti pihenőnap,,HU,2018-10-22
+New Zealand,Labour Day,Labour Day,,NZ,2018-10-22
+Hungary,Nemzeti ünnep,Nemzeti ünnep,,HU,2018-10-23
+Austria,Nationalfeiertag,Nationalfeiertag,,AT,2018-10-26
+Czech,Den vzniku samostatného československého státu,Den vzniku samostatného československého státu,,CZ,2018-10-28
+Norway,Søndag,Søndag,,NO,2018-10-28
+Sweden,Söndag,Söndag,,SE,2018-10-28
+Ireland,October Bank Holiday,October Bank Holiday,,IE,2018-10-29
+Slovenia,dan reformacije,dan reformacije,,SI,2018-10-31
+Austria,Allerheiligen,Allerheiligen,,AT,2018-11-01
+Belgium,Allerheiligen,Allerheiligen,,BE,2018-11-01
+Croatia,Svi sveti,Svi sveti,,HR,2018-11-01
+France,Toussaint,Toussaint,,FR,2018-11-01
+Hungary,Mindenszentek,Mindenszentek,,HU,2018-11-01
+Italy,Tutti i Santi,Tutti i Santi,,IT,2018-11-01
+Poland,Uroczystość Wszystkich świętych,Uroczystość Wszystkich świętych,,PL,2018-11-01
+Portugal,Dia de Todos os Santos,Dia de Todos os Santos,,PT,2018-11-01
+Slovenia,dan spomina na mrtve,dan spomina na mrtve,,SI,2018-11-01
+Spain,Todos los Santos,Todos los Santos,,ES,2018-11-01
+Brazil,Finados,Finados,,BR,2018-11-02
+Hungary,Mindenszentek utáni pihenőnap,Mindenszentek utáni pihenőnap,,HU,2018-11-02
+Finland,Pyhäinpäivä,Pyhäinpäivä,,FI,2018-11-03
+Japan,文化の日,文化の日,,JP,2018-11-03
+Sweden,Alla helgons dag,Alla helgons dag,,SE,2018-11-03
+Norway,Søndag,Søndag,,NO,2018-11-04
+Sweden,Söndag,Söndag,,SE,2018-11-04
+Colombia,Dia de Todos los Santos [All Saint's Day](Observed),Dia de Todos los Santos [All Saint's Day],,CO,2018-11-05
+Belarus,День Октябрьской революции,День Октябрьской революции,,BY,2018-11-07
+Belgium,Wapenstilstand,Wapenstilstand,,BE,2018-11-11
+France,Armistice 1918,Armistice 1918,,FR,2018-11-11
+Norway,Søndag,Søndag,,NO,2018-11-11
+Poland,Narodowe Święto Niepodległości,Narodowe Święto Niepodległości,,PL,2018-11-11
+Sweden,Söndag,Söndag,,SE,2018-11-11
+United States,Veterans Day,Veterans Day,False,US,2018-11-11
+Colombia,Independencia de Cartagena [Independence of Cartagena](Observed),Independencia de Cartagena [Independence of Cartagena],,CO,2018-11-12
+United States,Veterans Day (Observed),Veterans Day,False,US,2018-11-12
+Brazil,Proclamação da República,Proclamação da República,,BR,2018-11-15
+Czech,Den boje za svobodu a demokracii,Den boje za svobodu a demokracii,,CZ,2018-11-17
+Norway,Søndag,Søndag,,NO,2018-11-18
+Sweden,Söndag,Söndag,,SE,2018-11-18
+Mexico,Día de la Revolución [Revolution Day] (Observed),Día de la Revolución [Revolution Day],,MX,2018-11-19
+Argentina,Día Nacional de la Soberanía [National Sovereignty Day],Día Nacional de la Soberanía [National Sovereignty Day],,AR,2018-11-20
+Mexico,Día de la Revolución [Revolution Day],Día de la Revolución [Revolution Day],,MX,2018-11-20
+United States,Thanksgiving,Thanksgiving,True,US,2018-11-22
+Japan,勤労感謝の日,勤労感謝の日,,JP,2018-11-23
+Norway,Søndag,Søndag,,NO,2018-11-25
+Sweden,Söndag,Söndag,,SE,2018-11-25
+Mexico,Transmisión del Poder Ejecutivo Federal [Change of Federal Government] (Observed),Transmisión del Poder Ejecutivo Federal [Change of Federal Government],,MX,2018-11-30
+Scotland,St. Andrew's Day,St. Andrew's Day,,,2018-11-30
+United Kingdom,St. Andrew's Day [Scotland],St. Andrew's Day,False,GB,2018-11-30
+Mexico,Transmisión del Poder Ejecutivo Federal [Change of Federal Government],Transmisión del Poder Ejecutivo Federal [Change of Federal Government],,MX,2018-12-01
+Portugal,Restauração da Independência,Restauração da Independência,,PT,2018-12-01
+Norway,Søndag,Søndag,,NO,2018-12-02
+Sweden,Söndag,Söndag,,SE,2018-12-02
+Finland,Itsenäisyyspäivä,Itsenäisyyspäivä,,FI,2018-12-06
+Spain,Día de la constitución Española,Día de la constitución Española,,ES,2018-12-06
+Argentina,La Inmaculada Concepción [Immaculate Conception],La Inmaculada Concepción [Immaculate Conception],,AR,2018-12-08
+Austria,Mariä Empfängnis,Mariä Empfängnis,,AT,2018-12-08
+Italy,Immacolata Concezione,Immacolata Concezione,,IT,2018-12-08
+Portugal,Imaculada Conceição,Imaculada Conceição,,PT,2018-12-08
+Spain,La Inmaculada Concepción,La Inmaculada Concepción,,ES,2018-12-08
+Norway,Søndag,Søndag,,NO,2018-12-09
+Sweden,Söndag,Söndag,,SE,2018-12-09
+Norway,Søndag,Søndag,,NO,2018-12-16
+South Africa,Day of Reconciliation,Day of Reconciliation,,ZA,2018-12-16
+Sweden,Söndag,Söndag,,SE,2018-12-16
+South Africa,Day of Reconciliation (Observed),Day of Reconciliation,,ZA,2018-12-17
+Japan,天皇誕生日,天皇誕生日,,JP,2018-12-23
+Norway,Søndag,Søndag,,NO,2018-12-23
+Sweden,Söndag,Söndag,,SE,2018-12-23
+Czech,Štědrý den,Štědrý den,,CZ,2018-12-24
+Finland,Jouluaatto,Jouluaatto,,FI,2018-12-24
+Hungary,Szenteste,Szenteste,,HU,2018-12-24
+Japan,振替休日,振替休日,,JP,2018-12-24
+Sweden,Julafton,Julafton,,SE,2018-12-24
+Argentina,Navidad [Christmas],Navidad [Christmas],,AR,2018-12-25
+Australia,Christmas Day,Christmas Day,,AU,2018-12-25
+Austria,Christtag,Christtag,,AT,2018-12-25
+Belarus,Рождество Христово (католическое Рождество),Рождество Христово (католическое Рождество),,BY,2018-12-25
+Belgium,Kerstmis,Kerstmis,,BE,2018-12-25
+Brazil,Natal,Natal,,BR,2018-12-25
+Canada,Christmas Day,Christmas Day,,CA,2018-12-25
+Colombia,Navidad [Christmas],Navidad [Christmas],,CO,2018-12-25
+Croatia,Božić,Božić,,HR,2018-12-25
+Czech,1. svátek vánoční,1. svátek vánoční,,CZ,2018-12-25
+Denmark,Juledag,Juledag,,DK,2018-12-25
+England,Christmas Day,Christmas Day,,,2018-12-25
+Finland,Joulupäivä,Joulupäivä,,FI,2018-12-25
+France,Noël,Noël,,FR,2018-12-25
+Germany,Erster Weihnachtstag,Erster Weihnachtstag,,DE,2018-12-25
+Hungary,Karácsony,Karácsony,,HU,2018-12-25
+India,Christmas,Christmas,False,IN,2018-12-25
+Ireland,Christmas Day,Christmas Day,,IE,2018-12-25
+Isle of Man,Christmas Day,Christmas Day,,IM,2018-12-25
+Italy,Natale,Natale,,IT,2018-12-25
+Mexico,Navidad [Christmas],Navidad [Christmas],,MX,2018-12-25
+Netherlands,Eerste Kerstdag,Eerste Kerstdag,,NL,2018-12-25
+New Zealand,Christmas Day,Christmas Day,,NZ,2018-12-25
+Northern Ireland,Christmas Day,Christmas Day,,,2018-12-25
+Norway,Første juledag,Første juledag,,NO,2018-12-25
+Poland,Boże Narodzenie (pierwszy dzień),Boże Narodzenie (pierwszy dzień),,PL,2018-12-25
+Portugal,Dia de Natal,Dia de Natal,,PT,2018-12-25
+Scotland,Christmas Day,Christmas Day,,,2018-12-25
+Slovenia,Božič,Božič,,SI,2018-12-25
+South Africa,Christmas Day,Christmas Day,,ZA,2018-12-25
+Spain,Navidad,Navidad,,ES,2018-12-25
+Sweden,Juldagen,Juldagen,,SE,2018-12-25
+Switzerland,Weihnachten,Weihnachten,,CH,2018-12-25
+Ukraine,Різдво Христове (католицьке),Різдво Христове (католицьке),,UA,2018-12-25
+United Kingdom,Christmas Day,Christmas Day,True,GB,2018-12-25
+United States,Christmas Day,Christmas Day,True,US,2018-12-25
+Wales,Christmas Day,Christmas Day,,,2018-12-25
+Australia,Boxing Day,Boxing Day,,AU,2018-12-26
+Austria,Stefanitag,Stefanitag,,AT,2018-12-26
+Canada,Boxing Day,Boxing Day,,CA,2018-12-26
+Croatia,Sveti Stjepan,Sveti Stjepan,,HR,2018-12-26
+Czech,2. svátek vánoční,2. svátek vánoční,,CZ,2018-12-26
+Denmark,Anden juledag,Anden juledag,,DK,2018-12-26
+England,Boxing Day,Boxing Day,,,2018-12-26
+Finland,Tapaninpäivä,Tapaninpäivä,,FI,2018-12-26
+Germany,Zweiter Weihnachtstag,Zweiter Weihnachtstag,,DE,2018-12-26
+Hungary,Karácsony másnapja,Karácsony másnapja,,HU,2018-12-26
+Ireland,Boxing Day,Boxing Day,,IE,2018-12-26
+Isle of Man,Boxing Day,Boxing Day,,IM,2018-12-26
+Italy,Santo Stefano,Santo Stefano,,IT,2018-12-26
+Netherlands,Tweede Kerstdag,Tweede Kerstdag,,NL,2018-12-26
+New Zealand,Boxing Day,Boxing Day,,NZ,2018-12-26
+Northern Ireland,Boxing Day,Boxing Day,,,2018-12-26
+Norway,Andre juledag,Andre juledag,,NO,2018-12-26
+Poland,Boże Narodzenie (drugi dzień),Boże Narodzenie (drugi dzień),,PL,2018-12-26
+Scotland,Boxing Day,Boxing Day,,,2018-12-26
+Slovenia,dan samostojnosti in enotnosti,dan samostojnosti in enotnosti,,SI,2018-12-26
+South Africa,Day of Goodwill,Day of Goodwill,,ZA,2018-12-26
+Sweden,Annandag jul,Annandag jul,,SE,2018-12-26
+United Kingdom,Boxing Day,Boxing Day,True,GB,2018-12-26
+Wales,Boxing Day,Boxing Day,,,2018-12-26
+Norway,Søndag,Søndag,,NO,2018-12-30
+Sweden,Söndag,Söndag,,SE,2018-12-30
+Hungary,Szilveszter,Szilveszter,,HU,2018-12-31
+Sweden,Nyårsafton,Nyårsafton,,SE,2018-12-31
